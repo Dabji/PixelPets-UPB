@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Bytefang",
+    "species": "Perro",
+    "rarity": "Común",
+    "price": 45000,
+    "health": 92,
+    "image": "https://api.dicebear.com/9.x/bottts-neutral/svg?seed=Bytefang&backgroundColor=1e293b"
+  },
+  {
+    "id": 2,
+    "name": "Nimbus",
+    "species": "Gato",
+    "rarity": "Raro",
+    "price": 128500,
+    "health": 74,
+    "image": "https://api.dicebear.com/9.x/bottts-neutral/svg?seed=Nimbus&backgroundColor=1e293b"
+  },
+  {
+    "id": 3,
+    "name": "Ignisdrak",
+    "species": "Dragón",
+    "rarity": "Legendario",
+    "price": 980000,
+    "health": 100,
+    "image": "https://api.dicebear.com/9.x/bottts-neutral/svg?seed=Ignisdrak&backgroundColor=1e293b"
+  },
+  {
+    "id": 4,
+    "name": "Ceniza",
+    "species": "Fénix",
+    "rarity": "Épico",
+    "price": 540000,
+    "health": 38,
+    "image": "https://api.dicebear.com/9.x/bottts-neutral/svg?seed=Ceniza&backgroundColor=1e293b"
+  },
+  {
+    "id": 5,
+    "name": "Pixelito",
+    "species": "Perro",
+    "rarity": "Común",
+    "price": 32000,
+    "health": 65,
+    "image": "https://api.dicebear.com/9.x/bottts-neutral/svg?seed=Pixelito&backgroundColor=1e293b"
+  },
+  {
+    "id": 6,
+    "name": "Sombra",
+    "species": "Gato",
+    "rarity": "Épico",
+    "price": 415750,
+    "health": 88,
+    "image": "https://api.dicebear.com/9.x/bottts-neutral/svg?seed=Sombra&backgroundColor=1e293b"
+  },
+  {
+    "id": 7,
+    "name": "Glaciar",
+    "species": "Dragón",
+    "rarity": "Raro",
+    "price": 210000,
+    "health": 57,
+    "image": "https://api.dicebear.com/9.x/bottts-neutral/svg?seed=Glaciar&backgroundColor=1e293b"
+  },
+  {
+    "id": 8,
+    "name": "Aurora",
+    "species": "Fénix",
+    "rarity": "Legendario",
+    "price": 1250000,
+    "health": 96,
+    "image": "https://api.dicebear.com/9.x/bottts-neutral/svg?seed=Aurora&backgroundColor=1e293b"
+  },
+  {
+    "id": 9,
+    "name": "Trufa",
+    "species": "Conejo",
+    "rarity": "Común",
+    "price": 28900,
+    "health": 81,
+    "image": "https://api.dicebear.com/9.x/bottts-neutral/svg?seed=Trufa&backgroundColor=1e293b"
+  },
+  {
+    "id": 10,
+    "name": "Volt",
+    "species": "Conejo",
+    "rarity": "Raro",
+    "price": 156000,
+    "health": 24,
+    "image": "https://api.dicebear.com/9.x/bottts-neutral/svg?seed=Volt&backgroundColor=1e293b"
+  },
+  {
+    "id": 11,
+    "name": "Kraken Jr.",
+    "species": "Dragón",
+    "rarity": "Épico",
+    "price": 620400,
+    "health": 47,
+    "image": "https://api.dicebear.com/9.x/bottts-neutral/svg?seed=KrakenJr&backgroundColor=1e293b"
+  },
+  {
+    "id": 12,
+    "name": "Luna Mecha",
+    "species": "Gato",
+    "rarity": "Común",
+    "price": 51200,
+    "health": 12,
+    "image": "https://api.dicebear.com/9.x/bottts-neutral/svg?seed=LunaMecha&backgroundColor=1e293b"
+  }
+]
