@@ -1,5 +1,5 @@
-import { Heart, ShoppingCart } from 'lucide-react'
-import { RARITY_STYLES, formatPrice, getHealthColor } from '../constants/catalog'
+import { Coins, Heart } from 'lucide-react'
+import { RARITY_STYLES, formatPetId, formatPrice, getHealthColor } from '../constants/catalog'
 
 /**
  * Caso de Uso 2 (Estudiante B) — Tarjeta de mascota.
@@ -32,7 +32,12 @@ export default function PetCard({ pet }) {
       {/* Contenido */}
       <div className="flex flex-1 flex-col gap-3 p-4">
         <div>
-          <h3 className="truncate text-base font-semibold text-slate-50">{pet.name}</h3>
+          <div className="flex items-baseline justify-between gap-2">
+            <h3 className="truncate text-base font-semibold text-slate-50">{pet.name}</h3>
+            <span className="shrink-0 text-xs font-medium tabular-nums text-slate-400">
+              {formatPetId(pet.id)}
+            </span>
+          </div>
           <p className="text-xs text-slate-400">{pet.species}</p>
         </div>
 
@@ -61,20 +66,11 @@ export default function PetCard({ pet }) {
           </div>
         </div>
 
-        {/* Precio + acción */}
-        <div className="mt-auto flex items-center justify-between gap-2 pt-1">
-          <span className="text-lg font-bold tabular-nums text-slate-50">
-            {formatPrice(pet.price)}
-          </span>
-
-          <button
-            type="button"
-            className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-500 px-3 py-2 text-xs font-semibold text-white transition hover:bg-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-400/50"
-          >
-            <ShoppingCart size={14} />
-            Adoptar
-          </button>
-        </div>
+        {/* Precio en monedas virtuales */}
+        <p className="mt-auto flex items-center gap-2 pt-1 text-lg font-bold tabular-nums text-slate-50">
+          <Coins size={18} className="text-amber-400" aria-hidden="true" />
+          {formatPrice(pet.price)}
+        </p>
       </div>
     </article>
   )
