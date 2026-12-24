@@ -26,6 +26,8 @@ export default function SortControl({ value, onChange }) {
             key={option}
             type="button"
             onClick={() => onChange(option)}
+            aria-label={label}
+            title={label}
             aria-pressed={isActive}
             className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-medium transition sm:text-sm ${
               isActive

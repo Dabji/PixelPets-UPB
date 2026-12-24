@@ -33,13 +33,13 @@ export const SORT_OPTIONS = {
   PRICE_DESC: 'price-desc',
 }
 
-/** Formatea el precio como moneda local (COP, sin decimales). */
-export const formatPrice = (value) =>
-  new Intl.NumberFormat('es-CO', {
-    style: 'currency',
-    currency: 'COP',
-    maximumFractionDigits: 0,
-  }).format(value)
+const priceFormatter = new Intl.NumberFormat('es-CO', { maximumFractionDigits: 0 })
+
+/** Formatea el precio en monedas virtuales, la unidad que pide el caso práctico. */
+export const formatPrice = (value) => `${priceFormatter.format(value)} monedas`
+
+/** Formatea el identificador visible de la mascota: 1 -> "#001". */
+export const formatPetId = (id) => `#${String(id).padStart(3, '0')}`
 
 /** Devuelve el color de la barra de salud según el porcentaje. */
 export const getHealthColor = (health) => {
