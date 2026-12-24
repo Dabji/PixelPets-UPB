@@ -1,0 +1,39 @@
+# Dependencias agrupadas: un solo Pull Request al mes por ecosistema.
+version: 2
+
+updates:
+  - package-ecosystem: npm
+    directory: /
+    target-branch: develop
+    schedule:
+      interval: monthly
+      time: '08:00'
+      timezone: America/Bogota
+    open-pull-requests-limit: 1
+    commit-message:
+      prefix: chore
+      include: scope
+    groups:
+      npm-dependencies:
+        patterns:
+          - '*'
+    # Los saltos de versión mayor se deciden a mano.
+    ignore:
+      - dependency-name: '*'
+        update-types:
+          - version-update:semver-major
+
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: develop
+    schedule:
+      interval: monthly
+      time: '08:00'
+      timezone: America/Bogota
+    open-pull-requests-limit: 1
+    commit-message:
+      prefix: ci
+    groups:
+      actions-dependencies:
+        patterns:
+          - '*'
